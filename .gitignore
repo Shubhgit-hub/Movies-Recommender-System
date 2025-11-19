@@ -1,0 +1,58 @@
+# ===============================
+
+# Python + Machine Learning Project .gitignore
+
+# ===============================
+
+# Byte-compiled / optimized / DLL files
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Data files (can be very large)
+
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# Model or serialized data files
+
+*.pkl
+*.h5
+*.joblib
+*.npy
+*.npz
+
+# Logs and outputs
+
+*.log
+logs/
+outputs/
+checkpoints/
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+
+.vscode/
+.idea/
+
+# Environment and config files
+
+.env
+config.json
